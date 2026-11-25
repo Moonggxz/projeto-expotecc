@@ -7,6 +7,7 @@
     <title>Cadastro</title>
     <link rel="shortcut icon" href="../img/icone.ico" type="image/x-icon">
     <link rel="stylesheet" href="../estilo/pag_inicial.css">
+    <script src="../script/cadastro.js"></script>
 </head>
 
 <body>
@@ -24,9 +25,49 @@
     </header>
     <main>
         <article>
+            
+            </div>  
             <h2>Faça o cadastro no Clean box para produtos de qualidade</h2>
+            <div class="principal">
+                <div class="header">
+                    <span>CADASTRO DE SERVIDORES</span>
+                    <button id="abrir" onclick="abrir()">Cadastrar</button>
+                </div>
+            <div class="formulario">
+                <table id="tbServidor">
+                    <thead>
+                        <tr>
+                            <td>E-mail</td>
+                            <td>Nome</td>
+                            <td>Senha</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+
+                </table>
+            </div>
             <div>
-                
+                <dialog>
+                    <form>
+                        <label>E-mail</label>
+                        <input type="email" id="email" class="input" required data-index="new">
+
+                        <label>Nome</label>
+                        <input type="text" class="input" id="nome" required>
+
+                        <label>Telefone</label>
+                        <input type="tel" class="input" id="tel" required>
+
+                        <footer>
+                            <input type="button" value="Salvar" id="Salvar">
+                            <input type="button" value="Cancelar" id="Calcelar">
+                        </footer>
+
+
+                    </form>
+                </dialog>
             </div>
         </article>
     </main>
