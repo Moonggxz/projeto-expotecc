@@ -28,7 +28,7 @@
             
             </div>  
             <h2>Faça o cadastro no Clean box para produtos de qualidade</h2>
-            <div class="principal">
+            <div class="main">
                 <div class="header">
                     <span>CADASTRO DE SERVIDORES</span>
                     <button id="abrir" onclick="abrir()">Cadastrar</button>
@@ -37,9 +37,9 @@
                 <table id="tbServidor">
                     <thead>
                         <tr>
-                            <td>E-mail</td>
+                            <td id="themail">E-mail</td>
                             <td>Nome</td>
-                            <td>Senha</td>
+                            <td id="thsenha">Senha</td>
                         </tr>
                     </thead>
                     <tbody>
@@ -52,16 +52,13 @@
                 <dialog>
                     <form>
                         <label>E-mail</label>
-                        <input type="email" id="email" class="input" required data-index="new">
+                        <input type="email" id="email" class="input" required>
 
                         <label>Nome</label>
-                        <input type="text" class="input" id="nome" required>
+                        <input type="text" class="input" id="nome" required data-index="new">
 
                         <label>Senha</label>
                         <input type="password" class="senha" id="senha" required>
-
-                        <label>Telefone</label>
-                        <input type="tel" class="input" id="tel" required>
 
                         <footer>
                             <input type="button" value="Salvar" id="Salvar">
@@ -75,7 +72,6 @@
         </article>
     </main>
 
-    <script src=""></script>
 </body>
 
 </html>
