@@ -42,7 +42,7 @@ header {
 
 header > h1{
     text-align: center;
-    color: rgb(47, 203, 214);
+    color: rgba(0, 238, 255, 0.712);
     text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.514);
     font-size: 6em;
     padding-bottom: 10px;
@@ -79,7 +79,7 @@ nav > a:hover {
 main {
     background-color: var(--cor-branca);
     min-width: 360px;
-    max-width: 1200px;
+    max-width: 1000px;
     border-radius: 0px 0px 5px 5px;
     padding: 10px;
     margin: auto;
@@ -107,7 +107,7 @@ main  p{
 .main {
   margin: 20px;
   position: relative; 
-  width: 400px; 
+  width: 300px; 
   overflow: hidden; 
   border: 2px solid rgba(0, 0, 0, 0.548); 
   border-radius: 8px;
@@ -130,7 +130,7 @@ main  p{
 } 
 
 img{
-  width: 400px;
+  width: 300px;
 
 }
 

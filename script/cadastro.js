@@ -1,9 +1,6 @@
-const buttonAbrir = document.querySelector('.abri')
-
 function abrir() {
     const dialog = document.querySelector('dialog')
     dialog.showModal()
-
 }
 
 function fechar() {
@@ -12,52 +9,45 @@ function fechar() {
     limparInput()
 }
 
-
 function limparInput() {
-    document.getElementById('email').value = ""
-    document.getElementById('nome').value = ""
-    document.getElementById('senha').value = ""
+    document.getElementById('iemail').value = ""
+    document.getElementById('inome').value = ""
+    document.getElementById('isenha').value = ""
+    document.getElementById('inome').dataset.index = 'new'
 }
-
 
 const getLocalStorage = () => JSON.parse(localStorage.getItem('keyServidor')) ?? []
 
-const setLocalStorage =  (dbServidor) => localStorage.setItem('keyServidor', JSON.stringify(dbServidor))
+const setLocalStorage = (dbServidor) => localStorage.setItem('keyServidor', JSON.stringify(dbServidor))
 
-
-function isValidFields () {
-    return document.querySelector('form').reportValidity
+function isValidFields() {
+    return document.querySelector('form').reportValidity()
 }
 
-function createUpdate () {
-    if (isValidFields) {
+function createUpdate() {
+    if (isValidFields()) {
         const dados = {
-            email: document.querySelector('#email').value,
-            nome: document.querySelector('#nome').value,
-            senha: document.querySelector('#senha').value,
-
+            email: document.querySelector('#iemail').value,
+            nome: document.querySelector('#inome').value,
+            senha: document.querySelector('#isenha').value,
         }
 
-        const index = document.querySelector('nome').dataset.index
+        const index = document.querySelector('#inome').dataset.index
         if (index == 'new') {
             const dbServidor = getLocalStorage()
             dbServidor.push(dados)
             setLocalStorage(dbServidor)
             READ()
             fechar()
-
         } else {
-
-            const dbServidor = JSON.parse(localStorage.getItem('keyServidor'))
+            const dbServidor = getLocalStorage()
             dbServidor[index] = dados
             setLocalStorage(dbServidor)
             READ()
             fechar()
         }
-        
     }
 }
-
 
 const createRow = (pservidor, index) => {
     const newRow = document.createElement('tr')
@@ -70,7 +60,6 @@ const createRow = (pservidor, index) => {
             <button type="button" id="excluir-${index}">Excluir</button>
         </td>
     `
-
     document.querySelector('tbody').appendChild(newRow)
 }
 
@@ -86,10 +75,10 @@ function READ() {
 }
 
 function preencherinputs(pservidor) {
-    document.getElementById('email').value = pservidor.email
-    document.getElementById('nome').value = pservidor.nome
-    document.getElementById('senha').value = pservidor.senha
-    document.getElementById('nome').dataset.index = pservidor.index
+    document.getElementById('iemail').value = pservidor.email
+    document.getElementById('inome').value = pservidor.nome
+    document.getElementById('isenha').value = pservidor.senha
+    document.getElementById('inome').dataset.index = pservidor.index
 }
 
 function buttonEditar(index) {
@@ -104,11 +93,10 @@ function editDelete(event) {
         const [action, index] = event.target.id.split('-')
         if (action == 'editar') {
             buttonEditar(index)
-        } else {
+        } else if (action == 'excluir') {
             const dados = getLocalStorage()[index]
             const resposta = confirm(`Deseja realmente excluir o Servidor: ${dados.nome}`)
             if (resposta) {
-
                 const dbServidor = getLocalStorage()
                 dbServidor.splice(index, 1)
                 setLocalStorage(dbServidor)
@@ -118,23 +106,15 @@ function editDelete(event) {
     }
 }
 
-READ()
-
-
 document.addEventListener("DOMContentLoaded", function () {
+    READ()
+
     var bt = document.querySelector('#Salvar')
     bt.addEventListener('click', createUpdate)
 
-})
-
-document.addEventListener("DOMContentLoaded", function () {
     var bted = document.querySelector('tbody')
     bted.addEventListener('click', editDelete)
-    
-})
 
-document.addEventListener("DOMContentLoaded", function () {
     var btCancel = document.querySelector('#Cancelar')
     btCancel.addEventListener('click', fechar)
-    
 })

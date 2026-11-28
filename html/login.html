@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro</title>
     <link rel="shortcut icon" href="../img/icone.ico" type="image/x-icon">
-    <link rel="stylesheet" href="../estilo/pag_inicial.css">
+    <link rel="stylesheet" href="../estilo/login.css">
 </head>
 
 <body>
@@ -25,12 +25,39 @@
     <main>
         <article>
             <h2>Faça o cadastro no Clean box para produtos de qualidade</h2>
-            <p>Tela de login</p>
+            <section id="login">
+                <p>Faça seu Login</p>
+                <form method="post" autocomplete="on" action="produtos.html">
+                    <fieldset>
+                        <div>
+                            <label for="iemail">E-mail</label>
+                            <input type="email" name="email" id="iemail" placeholder="Email@gmail.com" required>
+                        </div>
+
+                        <div>
+                            <label for="inome">Nome</label>
+                            <input type="text" name="nome" id="inome" minlength="3" maxlength="20" placeholder="Nome">
+                        </div>
+
+                        <div>
+                            <label for="isenha">Senha</label>
+                            <input type="password" name="senha" id="isenha" minlength="8" maxlength="20"
+                                placeholder="54321">
+
+                        </div>
+
+
+                    </fieldset>
+                    <div>
+                        <input type="submit" value="Logar" id="Logar">
+                        <input type="reset" value="Limpar" id="Limpar">
+                    </div>
+                </form>
+            </section>
         </article>
-        
     </main>
 
-<script src=""></script>
+    <script src=""></script>
 </body>
 
 </html>

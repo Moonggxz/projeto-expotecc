@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-bt">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro</title>
     <link rel="shortcut icon" href="../img/icone.ico" type="image/x-icon">
-    <link rel="stylesheet" href="../estilo/pag_inicial.css">
+    <link rel="stylesheet" href="../estilo/cadastro.css">
     <script src="../script/cadastro.js"></script>
 </head>
 
@@ -25,49 +25,46 @@
     </header>
     <main>
         <article>
-            
-            </div>  
             <h2>Faça o cadastro no Clean box para produtos de qualidade</h2>
             <div class="main">
                 <div class="header">
                     <span>CADASTRO DE SERVIDORES</span>
-                    <button id="abrir" onclick="abrir()">Cadastrar</button>
+                    <button type="button" id="abrir" onclick="abrir()">Novo</button>
                 </div>
-            <div class="divTable">
-                <table id="tbServidor">
-                    <thead>
-                        <tr>
-                            <td id="themail">E-mail</td>
-                            <td>Nome</td>
-                            <td id="thsenha">Senha</td>
-                        </tr>
-                    </thead>
-                    <tbody>
 
-                    </tbody>
+                <div>
+                    <div class="divTable">
+                        <table id="tbServidor">
+                            <thead>
+                                <tr>
+                                    <th id="themail">E-mail</th>
+                                    <th>Nome</th>
+                                    <th id="thsen">Senha</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                    <dialog>
+                        <form autocomplete="on" method="dialog">
+                            <label for="iemail">E-mail</label>
+                            <input id="iemail" class="input" type="email" required minlength="8" maxlength="30">
 
-                </table>
-            </div>
-            <div>
-                <dialog>
-                    <form>
-                        <label>E-mail</label>
-                        <input type="email" id="email" class="input" required>
+                            <label for="inome">Nome</label>
+                            <input id="inome" class="input" type="text" required data-index="new" minlength="15" maxlength="30">
+                            
+                            <label for="isenha">Senha</label>
+                            <input id="isenha" class="input" type="password" required minlength="8" maxlength="15">
 
-                        <label>Nome</label>
-                        <input type="text" class="input" id="nome" required data-index="new">
-
-                        <label>Senha</label>
-                        <input type="password" class="senha" id="senha" required>
-
-                        <footer>
-                            <input type="button" value="Salvar" id="Salvar">
-                            <input type="button" value="Cancelar" id="Cancelar">
-                        </footer>
-
-
-                    </form>
-                </dialog>
+                            <footer>
+                                <input type="button" value="Salvar" id="Salvar">
+                                <input type="button" value="Cancelar" id="Cancelar">
+                            </footer>
+                        </form>
+                    </dialog>
+                </div>
             </div>
         </article>
     </main>

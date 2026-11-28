@@ -29,25 +29,22 @@ body {
   font-family: var(--fonte-normal);
   background-color: var(--cor0);
   width: 100vw;
-  /*vh e vw é uma medida que representa a % da altura e largura*/
   height: 100vh;
-  display: flex;
   align-items: center;
-  justify-content: center;
-  background-color: rgba(130, 200, 236, 0.1);
+  background-color: var(--cor0);
 }
 
 header {
   background-image: linear-gradient(to bottom, var(--cor2), var(--cor4));
   padding: 20px;
   box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.568);
-  max-height: 200px;
+  max-height: 300px;
 
 }
 
 header>h1 {
   text-align: center;
-  color: rgb(47, 203, 214);
+  color: rgba(0, 238, 255, 0.712);
   text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.514);
   font-size: 6em;
   padding-bottom: 10px;
@@ -73,6 +70,7 @@ nav>a {
   padding: 15px;
 
 }
+
 
 nav>a:hover {
   background-color: var(--cor4);
@@ -109,11 +107,148 @@ main p {
   padding-top: 10px;
 }
 
-
-
-
-
-
 button {
   cursor: pointer;
+}
+
+.header {
+  min-height: 80px;
+  background-image: linear-gradient(to right, var(--cor1), transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 25px;
+  font-weight: 900;
+  color: rgb(1, 75, 1);
+  padding: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+button{
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  color: var(--cor0);
+  background-color: var(--cor4);
+}
+
+button:hover {
+  background-color: var(--cor3);
+  transition-duration: 0.5s;
+}
+
+
+dialog {
+  position: relative;
+  margin: 0 auto;
+  top: 30%;
+  width: 50vw;
+  height: 25vw;
+  border: none;
+  border-radius: 10px;
+  opacity: 0.9;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  font-size: 17px;
+  align-items: center;
+
+  margin-top: 50px;
+}
+
+form input {
+  width: 600px;
+  border-radius: 3px;
+  font-size: 20px;
+}
+
+form label {
+  font-size: 20px;
+
+}
+
+form button {
+  margin-top: 15px;
+}
+
+.divTable {
+  padding: 10px;
+  width: auto;
+  height: inherit;
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-spacing: 10px;
+  word-break: break-all;
+  border-collapse: collapse;
+}
+
+
+thead {
+  background-color: rgba(130, 200, 236, 0.1);
+}
+
+thead tr td {
+  padding: 5px;
+  text-align: start;
+  margin-bottom: 50px;
+}
+
+tbody tr td {
+  vertical-align: text-top;
+  padding: 6px;
+  max-width: 50px;
+}
+
+tbody tr {
+  margin-bottom: 50px;
+}
+
+#Salvar {
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  color: var(--cor0);
+  background-color: var(--cor4);
+  width: 60%;
+  margin-top: 10px;
+}
+
+#Cancelar {
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  background-color: #de1414;
+  width: 60%;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+#Cancelar:hover {
+  cursor: pointer;
+  background-color: crimson;
+  color: darkred;
+  transition-duration: 0.5s;
+}
+
+#Salvar:hover {
+  cursor: pointer;
+  background-color: green;
+  color: lime;
+  transition-duration: 0.5s;
+}
+
+footer {
+  display: flex;
 }
