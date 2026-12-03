@@ -136,6 +136,7 @@ section.card {
     background-image: linear-gradient(to bottom, rgb(117, 241, 123), rgb(195, 252, 122));
     width: 100%;
     max-width: 200px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.459);
 }
 
 section.card>.card-title {
@@ -147,16 +148,32 @@ section.card>.card-title {
 
 section.card>img {
     border-radius: 10px;
-    border: 1px solid rgb(77, 77, 77);
+    border: 2px solid rgb(77, 77, 77);
 }
 
 section>.card-body>.card-text {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: black;
     text-indent: 0;
+    font-size: 1.4em;
     margin-bottom: 15px;
 }
 
+@keyframes moverbloco {
+    0% {
+        transform: translateY(-30%);
+    }
+    50% {
+        transform: translateY(30%);
+    }
+
+    100% {
+        transform: translateY(-30%);
+    }
+}
+
 .botao {
+    position: relative;
     display: inline-block;
     padding: 10px 20px;
     background-color: lime;
@@ -165,6 +182,18 @@ section>.card-body>.card-text {
     font-weight: bolder;
     border: 1px solid black;
     border-radius: 5px;
+    animation-name: moverbloco;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    
+}
+
+
+
+.botao:hover {
+    background-color: #9BFF99;
+    transition-duration: .5s;
+    
 }
 
 @media (max-width: 767px) {
@@ -200,7 +229,7 @@ section>.card-body>.card-text {
     }
 
     main {
-        width: 95%;
+        width: 85%;
         padding: 15px;
     }
 }
