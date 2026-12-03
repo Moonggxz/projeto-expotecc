@@ -1,82 +1,81 @@
 @charset "UTF-8";
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700&family=Roboto:wght@100;300;400;500;700;900&family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bebas+Neue&display=swap');
+
+@import url("https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bebas+Neue&display=swap");
 
 @font-face {
-  font-family: 'Melon Squishy';
-  src: url('../fontes/Soap\ Bubble.otf') format(opentype);
+  font-family: "Melon Squishy";
+  src: url("../fontes/Soap Bubble.otf") format("opentype");
 }
 
 :root {
-  --cor0: #CDFFCC;
+  --cor0: #a1eb9f;
   --cor1: #9BFF99;
   --cor2: #45aa43b0;
   --cor3: #048d02c4;
   --cor4: #058f03;
   --cor-branca: rgb(232, 238, 243);
-
   --fonte-normal: Arial, Helvetica, sans-serif;
-  --fonte-destaque: 'Bebas Neue', cursive;
-  --fonte-titulo: 'Melon Squishy', cursive;
+  --fonte-destaque: "Bebas Neue", cursive;
+  --fonte-titulo: "Melon Squishy", cursive;
 }
 
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
+  width: 100%;
+  min-height: 100vh;
   font-family: var(--fonte-normal);
-  background-color: var(--cor0);
-  width: 100vw;
-  height: 100vh;
-  align-items: center;
   background-color: var(--cor0);
 }
 
 header {
   background-image: linear-gradient(to bottom, var(--cor2), var(--cor4));
-  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.568);
-  max-height: 300px;
   padding: 20px;
-
+  box-shadow: 1px 1px 8px rgba(36, 28, 28, 0.568);
 }
 
-header>h1 {
+header > h1 {
   text-align: center;
   color: rgba(0, 238, 255, 0.712);
-  text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.514);
-  font-size: 6em;
+  text-shadow: 1px 2px 3px rgba(29, 23, 23, 0.514);
+  font-size: clamp(2.5rem, 8vw, 6rem);
   padding-bottom: 10px;
   font-family: var(--fonte-titulo);
-
 }
 
-header> p {
+header > p {
   text-align: center;
   color: var(--cor0);
-  font-size: 2em;
+  font-size: clamp(1.2rem, 4vw, 2rem);
   font-family: var(--fonte-destaque);
   padding-top: 10px;
   padding-bottom: 20px;
-
 }
 
 #burger {
   display: none;
 }
 
-nav>a {
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav > a {
   color: var(--cor0);
   text-decoration: none;
   font-weight: bolder;
   font-size: 1.2em;
-  padding: 10px;
-
+  padding: 15px;
 }
 
-
-nav>a:hover {
+nav > a:hover {
   background-color: var(--cor4);
   color: var(--cor1);
   border-radius: 10px;
@@ -84,14 +83,13 @@ nav>a:hover {
 }
 
 main {
-  background-color: var(--cor-branca);
-  width: 80vw;
+  background-color: aliceblue;
+  width: 90%;
+  max-width: 1000px;
   border-radius: 0px 0px 5px 5px;
-  padding: 10px;
+  padding: 20px;
   margin: auto;
-  text-indent: 15px;
-  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.384);
-
+  box-shadow: 2px 2px 3px rgba(61, 45, 45, 0.384);
 }
 
 main h2 {
@@ -108,6 +106,20 @@ main p {
   font-weight: bold;
   text-indent: 30px;
   padding-top: 10px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+
+article p {
+  font-family: var(--fonte-destaque);
+  font-size: 1.55em;
+  text-align: center;
+  text-indent: 0;
 }
 
 button {
@@ -260,33 +272,42 @@ footer {
   display: flex;
 }
 
-@media (min-width:320px) and (max-width:767px) {
-
+@media (max-width: 767px) {
   header {
-    display: block;
-    padding: 0px;
+    padding: 10px 0 0 0;
   }
 
-  header a{
+  header a {
     font-size: 1em;
   }
 
-
-  
   #burger {
-  display: flex;
-  justify-content: center;
-  padding: 10px;
-  background-color: #058f03;
+    display: flex;
+    justify-content: center;
+    padding: 7px;
+    background-color: #058f03;
   }
 
   #burger:hover {
     background-color: #05ac02;
     cursor: pointer;
-    transition-duration: .3s;
+    transition-duration: 0.3s;
   }
 
+  nav a{
+    
+    padding: 10px;
+  }
   nav {
-    display:  none;
+    
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    
+  }
+
+  main {
+    width: 95%;
+    padding: 15px;
   }
 }
