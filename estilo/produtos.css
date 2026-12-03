@@ -64,6 +64,7 @@ header > p {
 
 }
 
+
 nav  > a{
     justify-content: space;
     color: var(--cor0);
@@ -109,6 +110,7 @@ main  p{
     padding-top: 10px;
 }
  
+
 
 img{
   max-width: 100%;
@@ -159,4 +161,35 @@ section.card {
     text-decoration: none;
     color: var(--cor-branca);
     font-weight: bolder;
+}
+
+@media (min-width:320px) and (max-width:767px) {
+
+  header {
+    display: block;
+    padding: 0px;
+  }
+
+  header a{
+    font-size: 1em;
+  }
+
+
+  
+  #burger {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background-color: #058f03;
+  }
+
+  #burger:hover {
+    background-color: #05ac02;
+    cursor: pointer;
+    transition-duration: .3s;
+  }
+
+  nav {
+    display:  none;
+  }
 }

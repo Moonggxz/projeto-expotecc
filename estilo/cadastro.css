@@ -36,9 +36,9 @@ body {
 
 header {
   background-image: linear-gradient(to bottom, var(--cor2), var(--cor4));
-  padding: 20px;
   box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.568);
   max-height: 300px;
+  padding: 20px;
 
 }
 
@@ -60,6 +60,10 @@ header> p {
   padding-top: 10px;
   padding-bottom: 20px;
 
+}
+
+#burger {
+  display: none;
 }
 
 nav>a {
@@ -257,19 +261,29 @@ footer {
 }
 
 @media (min-width:320px) and (max-width:767px) {
+
   header {
     display: block;
+    padding: 0px;
   }
 
   header a{
     font-size: 1em;
   }
+
+
   
   #burger {
   display: flex;
   justify-content: center;
   padding: 10px;
   background-color: #058f03;
+  }
+
+  #burger:hover {
+    background-color: #05ac02;
+    cursor: pointer;
+    transition-duration: .3s;
   }
 
   nav {

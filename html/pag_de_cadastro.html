@@ -13,7 +13,7 @@
     <script src="../script/cadastro.js"></script>
 </head>
 
-<body>
+<body onresize="mudouTamanho()">
     <header>
         <h1>Clean box</h1>
         <p>Rei da limpeza</p>
@@ -73,6 +73,15 @@
         </article>
     </main>
 
+    <script>
+        function abrirMenu() {
+                if (conteudo.style.display == 'flex') {
+                    conteudo.style.display = 'none'
+                } else {
+                    conteudo.style.display = 'flex'
+                }
+            }
+    </script>
 </body>
 
 </html>

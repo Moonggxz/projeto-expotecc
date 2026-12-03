@@ -5,19 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
     <link rel="shortcut icon" href="../img/icone.ico" type="image/x-icon">
     <link rel="stylesheet" href="../estilo/produtos.css">
+
 </head>
 
-<body>
+<body onresize="mudouTamanho()">
     <header>
         <h1>Clean box</h1>
         <p>Rei da limpeza</p>
         <section>
+            <span id="burger" class="material-symbols-outlined" onclick="abrirMenu()">menu</span>
         </section>
-        <nav>
+        <nav id="conteudo">
             <a href="produtos.html">Produtos</a>
-            <a href="pag_de_cadastro.html">Cadastro</a> 
+            <a href="pag_de_cadastro.html">Cadastro</a>
             <a href="login.html">Ja é Cadastrado?</a>
             <a href="pag_inicial.html">Página inicial</a>
         </nav>
@@ -33,13 +37,21 @@
             <img src="../img/sabonete01.jpeg" alt="">
             <div class="card-body">
                 <p class="card-text">7,99R$</p>
-                 <a href="#" class="botao">Go somewhere</a>
+                <a href="#" class="botao">Go somewhere</a>
             </div>
-            
+
         </section>
     </main>
 
-<script src=""></script>
+    <script>
+        function abrirMenu() {
+                if (conteudo.style.display == 'flex') {
+                    conteudo.style.display = 'none'
+                } else {
+                    conteudo.style.display = 'flex'
+                }
+            }
+    </script>
 </body>
 
 </html>
