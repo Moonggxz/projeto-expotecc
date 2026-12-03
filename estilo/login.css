@@ -66,6 +66,7 @@ nav  > a{
     font-weight: bolder;
     font-size: 1.2em;
     padding: 15px;
+    
 
 } 
 
@@ -78,8 +79,7 @@ nav > a:hover {
 
 main {
     background-color: var(--cor-branca);
-    min-width: 360px;
-    max-width: 1000px;
+    width: 80vw;
     border-radius: 0px 0px 5px 5px;
     padding: 10px;
     margin: auto;

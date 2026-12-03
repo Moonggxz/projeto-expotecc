@@ -52,7 +52,7 @@ header>h1 {
 
 }
 
-header>p {
+header> p {
   text-align: center;
   color: var(--cor0);
   font-size: 2em;
@@ -67,7 +67,7 @@ nav>a {
   text-decoration: none;
   font-weight: bolder;
   font-size: 1.2em;
-  padding: 15px;
+  padding: 10px;
 
 }
 
@@ -81,8 +81,7 @@ nav>a:hover {
 
 main {
   background-color: var(--cor-branca);
-  min-width: 360px;
-  max-width: 1200px;
+  width: 80vw;
   border-radius: 0px 0px 5px 5px;
   padding: 10px;
   margin: auto;
@@ -126,9 +125,12 @@ button {
   border-radius: 10px;
 }
 
+
+
 button{
   font-size: 20px;
   padding: 6px;
+  margin: 7px;
   border-radius: 5px;
   border: none;
   color: var(--cor0);
@@ -137,6 +139,7 @@ button{
 
 button:hover {
   background-color: var(--cor3);
+  transform: translateY(-25%);
   transition-duration: 0.5s;
 }
 
@@ -251,4 +254,25 @@ tbody tr {
 
 footer {
   display: flex;
+}
+
+@media (min-width:320px) and (max-width:767px) {
+  header {
+    display: block;
+  }
+
+  header a{
+    font-size: 1em;
+  }
+  
+  #burger {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background-color: #058f03;
+  }
+
+  nav {
+    display:  none;
+  }
 }

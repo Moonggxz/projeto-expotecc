@@ -54,7 +54,6 @@ const createRow = (pservidor, index) => {
     newRow.innerHTML = `
         <td>${pservidor.email}</td>
         <td>${pservidor.nome}</td>
-        <td>${pservidor.senha}</td>
         <td>
             <button type="button" id="editar-${index}">Editar</button>
             <button type="button" id="excluir-${index}">Excluir</button>
