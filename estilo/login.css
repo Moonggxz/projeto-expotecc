@@ -60,6 +60,10 @@ header > p {
 
 }
 
+#burger {
+    display: none;
+}
+
 nav  > a{
     color: var(--cor0);
     text-decoration: none;
@@ -141,4 +145,35 @@ input {
     color: var(--cor0);
     cursor: pointer;
     transition-duration: 0.5s;
+}
+
+@media (min-width:320px) and (max-width:767px) {
+
+  header {
+    display: block;
+    padding: 0px;
+  }
+
+  header a {
+    font-size: 1em;
+  }
+
+
+
+  #burger {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: #058f03;
+  }
+
+  #burger:hover {
+    background-color: #05ac02;
+    cursor: pointer;
+    transition-duration: .3s;
+  }
+
+  nav {
+    display: none;
+  }
 }
