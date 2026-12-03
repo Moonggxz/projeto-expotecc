@@ -7,7 +7,7 @@ function abrirMenu() {
             }
 
 function mudouTamanho() {
-            if (window.innerWidth >= 768) {
-                conteudo.style.display = 'block'
+            if (window.innerWidth >= 767) {
+                conteudo.style.display = 'flex'
             } else { conteudo.style.display = 'none' }
         }

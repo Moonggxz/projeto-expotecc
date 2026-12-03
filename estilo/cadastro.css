@@ -64,7 +64,6 @@ nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
 }
 
 nav > a {
@@ -273,41 +272,39 @@ footer {
 }
 
 @media (max-width: 767px) {
-  header {
-    padding: 10px 0 0 0;
-  }
+    header {
+        padding: 10px 0 0 0;
+    }
 
-  header a {
-    font-size: 1em;
-  }
+    header a {
+        font-size: 1em;
+    }
 
-  #burger {
-    display: flex;
-    justify-content: center;
-    padding: 7px;
-    background-color: #058f03;
-  }
+    #burger {
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+        background-color: #058f03;
+    }
 
-  #burger:hover {
-    background-color: #05ac02;
-    cursor: pointer;
-    transition-duration: 0.3s;
-  }
+    #burger:hover {
+        background-color: #05ac02;
+        cursor: pointer;
+        transition-duration: 0.3s;
+    }
 
-  nav a{
-    
-    padding: 10px;
-  }
-  nav {
-    
-    display: none;
-    flex-direction: column;
-    text-align: center;
-    
-  }
+    nav {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+    }
 
-  main {
-    width: 95%;
-    padding: 15px;
-  }
+    nav > a{
+        border-top: 1px solid black;
+    }
+
+    main {
+        width: 85%;
+        padding: 15px;
+    }
 }
