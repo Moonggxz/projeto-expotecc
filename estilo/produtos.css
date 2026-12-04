@@ -116,6 +116,7 @@ main p {
 article {
     border-top: 1px solid black;
     border-bottom: 1px solid black;
+    border-radius: 5px;
     padding: 20px;
 }
 
