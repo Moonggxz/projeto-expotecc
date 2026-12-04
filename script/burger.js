@@ -11,3 +11,7 @@ function mudouTamanho() {
                 conteudo.style.display = 'flex'
             } else { conteudo.style.display = 'none' }
         }
+
+function entrar_h1() {
+            titulo.style.cursor = 'pointer'
+        }

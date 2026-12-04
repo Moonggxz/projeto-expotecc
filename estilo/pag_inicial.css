@@ -45,7 +45,15 @@ header>h1 {
   font-size: clamp(2.5rem, 8vw, 6rem);
   padding-bottom: 10px;
   font-family: var(--fonte-titulo);
+  
 }
+
+header > h1 > a {
+  text-decoration: none;
+  color: rgba(0, 238, 255, 0.712);
+}
+
+
 
 header>p {
   text-align: center;
