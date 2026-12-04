@@ -113,12 +113,9 @@ main p {
     padding-bottom: 20px;
 }
 
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: auto;
-    overflow: hidden;
+article {
+    border: 1px solid black;
+    padding: 20px;
 }
 
 article p {
@@ -127,6 +124,16 @@ article p {
     text-align: center;
     text-indent: 0;
 }
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+}
+
+
 
 .produtos-container {
     display: flex;
