@@ -15,7 +15,7 @@
 
 <body onresize="mudouTamanho()">
     <header>
-        <h1>Clean box</h1>
+        <h1 id="titulo"><a href="pag_inicial.html">Clean box</a></h1>
         <p>Rei da limpeza</p>
         <section>
             <span id="burger" class="material-symbols-outlined" onclick="abrirMenu()">menu</span>
@@ -39,7 +39,7 @@
                     <img src="../img/sabonete07.png" alt="">
                     <div class="card-body">
                         <p class="card-text">19,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
@@ -47,7 +47,7 @@
                     <img src="../img/sabonete04.png" alt="">
                     <div class="card-body">
                         <p class="card-text">14,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
@@ -55,7 +55,7 @@
                     <img src="../img/sabonete05.png" alt="">
                     <div class="card-body">
                         <p class="card-text">16,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
@@ -64,7 +64,7 @@
                     <div class="card-body">
                         <p class="card-text">18,99R$</p>
                         <a href="pag_compra.html"
-                            target="_blank" referrerpolicy="referrer" class="botao">Compre</a>
+                            target="_blank" referrerpolicy="referrer" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
 
@@ -74,34 +74,34 @@
             <div class="produtos-container">
                 <section class="card">
                     <h4 class="card-title">Sanol</h4>
-                    <img src="../img/desinfetante01.png" alt="">
+                    <img src="../img/desinfetante01.png" alt="" class="imagem-produto">
                     <div class="card-body">
                         <p class="card-text">10,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
                     <h4 class="card-title">Ype Pinho</h4>
-                    <img src="../img/desinfetante02.png" alt="">
+                    <img src="../img/desinfetante02.png" alt="" class="imagem-produto">
                     <div class="card-body">
                         <p class="card-text">11,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
                     <h4 class="card-title">Vet+20</h4>
-                    <img src="../img/desinfetante03.png" alt="">
+                    <img src="../img/desinfetante03.png" alt="" class="imagem-produto">
                     <div class="card-body">
                         <p class="card-text">15,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
                 <section class="card">
                     <h4 class="card-title">Veja Desinfetante</h4>
-                    <img src="../img/desinfetante04.png" alt="">
+                    <img src="../img/desinfetante04.png" alt="" class="imagem-produto">
                     <div class="card-body">
                         <p class="card-text">12,99R$</p>
-                        <a href="pag_compra.html" class="botao">Compre</a>
+                        <a href="pag_compra.html" class="botao" onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
 
@@ -110,6 +110,22 @@
     </main>
 
     <script src="../script/burger.js"></script>
+
+    <script>
+        function salvarItem() {
+            const titulo_item = document.getElementsByClassName('card-title').value
+            const preco = document.getElementsByClassName('card-text')[0].value
+            const imagem_item = document.getElementsByClassName('imagem-produto').value
+
+            localStorage.setItem('dadoPreco') 
+            localStorage.setItem('dadoImagem')
+            localStorage.setItem('dadoTitulo', titulo_item)
+
+            window.location.href = 'pag_compra.html'
+        }
+
+
+    </script>
 </body>
 
 </html>

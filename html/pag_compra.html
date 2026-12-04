@@ -27,7 +27,11 @@
     </header>
     <main>
         <article>
-        <p>Página de Compras</p>
+        <h2>Página de Compras</p></h1>
+            <p id="titulo-item"></p>
+            <section id="imagem-compra">
+
+            </section>
         </article>
     </main>
     <footer>
@@ -36,7 +40,13 @@
     <script src="../script/burger.js"></script>
     <script src="../script/pag_inicial.js"></script>
     <script>
-        
+        const tituloRecebido = localStorage.getItem('dadoTitulo')
+
+        if (tituloRecebido) {
+            document.getElementById("titulo-item").innerText = tituloRecebido
+        } else {
+            document.getElementById("titulo-item").innerText = "Nemhum título Recebido"
+        }
         
     </script>
 </body>
