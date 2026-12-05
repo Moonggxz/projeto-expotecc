@@ -47,9 +47,9 @@ header>h1 {
     font-family: var(--fonte-titulo);
 }
 
-header > h1 > a {
-  text-decoration: none;
-  color: rgba(0, 238, 255, 0.712);
+header>h1>a {
+    text-decoration: none;
+    color: rgba(0, 238, 255, 0.712);
 }
 
 header>p {
@@ -146,6 +146,7 @@ img {
     display: flex;
     padding: 10px;
     margin: 20px;
+    gap: 20px;
     flex-flow: row wrap;
     justify-content: space-around;
 
@@ -153,15 +154,15 @@ img {
 
 .categoria {
     color: black;
-    background-image: linear-gradient(to right, aliceblue, rgb(218, 226, 233),transparent);
+    background-image: linear-gradient(to right, aliceblue, rgb(218, 226, 233), transparent);
     margin-top: 20px;
 }
 
 section.card {
     display: flex;
-    flex: 0 0 250px;
+
     flex-direction: column;
-    align-items: center;       
+    align-items: center;
     padding: 20px;
     gap: 10px;
     border: 1px solid rgb(46, 34, 34);
@@ -196,6 +197,7 @@ section>.card-body>.card-text {
     0% {
         transform: translateY(-30%);
     }
+
     50% {
         transform: translateY(30%);
     }
@@ -218,7 +220,7 @@ section>.card-body>.card-text {
     animation-name: moverbloco;
     animation-duration: 3s;
     animation-iteration-count: infinite;
-    
+
 }
 
 
@@ -226,7 +228,7 @@ section>.card-body>.card-text {
 .botao:hover {
     background-color: #9BFF99;
     transition-duration: .5s;
-    
+
 }
 
 @media (max-width: 767px) {
@@ -257,7 +259,7 @@ section>.card-body>.card-text {
         text-align: center;
     }
 
-    nav > a{
+    nav>a {
         border-top: 1px solid black;
     }
 

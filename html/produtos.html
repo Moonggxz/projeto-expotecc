@@ -11,6 +11,7 @@
     <link rel="shortcut icon" href="../img/icone.ico" type="image/x-icon">
     <link rel="stylesheet" href="../estilo/produtos.css">
 
+
 </head>
 
 <body onresize="mudouTamanho()">
@@ -63,8 +64,8 @@
                     <img src="../img/sabonete06.png" alt="">
                     <div class="card-body">
                         <p class="card-text">18,99R$</p>
-                        <a href="pag_compra.html"
-                            target="_blank" referrerpolicy="referrer" class="botao" onclick="salvarItem()">Compre</a>
+                        <a href="pag_compra.html" target="_blank" referrerpolicy="referrer" class="botao"
+                            onclick="salvarItem()">Compre</a>
                     </div>
                 </section>
 
@@ -110,22 +111,6 @@
     </main>
 
     <script src="../script/burger.js"></script>
-
-    <script>
-        function salvarItem() {
-            const titulo_item = document.getElementsByClassName('card-title').value
-            const preco = document.getElementsByClassName('card-text')[0].value
-            const imagem_item = document.getElementsByClassName('imagem-produto').value
-
-            localStorage.setItem('dadoPreco') 
-            localStorage.setItem('dadoImagem')
-            localStorage.setItem('dadoTitulo', titulo_item)
-
-            window.location.href = 'pag_compra.html'
-        }
-
-
-    </script>
 </body>
 
 </html>

@@ -130,7 +130,7 @@ button {
   cursor: pointer;
 }
 
-.header {
+.cabecalho {
   min-height: 80px;
   background-image: linear-gradient(to right, var(--cor1), transparent);
   display: flex;
