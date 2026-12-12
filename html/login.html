@@ -32,46 +32,43 @@
             <h2>Faça o cadastro no Clean box para produtos de qualidade</h2>
             <section id="login">
                 <p>Faça seu Login</p>
-                <form method="post" autocomplete="off" action="produtos.html" target="_self">
-                    <fieldset>
+                <form method="post" autocomplete="off" action="produtos.html" class="form">
 
-                        <div>
-                            <label for="exampleFormControlInput" class="form-label mb-2">Endereço de Email</label>
+                        <div class="grupo-nome">
+                            <input type="email" class="form-control" id="exampleFormControlInput" required>
+
+
+                            <label for="exampleFormControlInput" class="form-label mb-2">E-mail</label>
+
                         </div>
 
-                        <input type="email" class="form-control" id="exampleFormControlInput"
-                            placeholder="nome@exemplo.com">
+                        <div class="grupo-nome">
 
-                        <div>
-                            <div>
-                                <label for="sizesInputSmall" class="form-label">Nome</label>
-                            </div>
-                            <input class="form-control form-control-sm" type="text" id="sizesInputSmall"
-                                placeholder="nome" aria-label="Nome">
+                            <input class="form-control form-control-sm" type="text" id="sizesInputSmall" required
+                                aria-label="Nome">
+
+                            <label for="sizesInputSmall" class="form-label">Nome</label>
+
+
                         </div>
 
-                        <div class="row g-3 align-items-center">
-                            <div class="col-auto">
-                                <label for="inputPassword6" class="col-form-label">Senha</label>
-                            </div>
-                            <div class="col-auto">
-                                <input type="password" id="inputPassword6" class="form-control"
+                        <div class="grupo-nome">
+                                <input type="password" id="inputPassword" class="form-control" required
                                     aria-describedby="passwordHelpInline">
-                            </div>
-                            <div class="col-auto">
-                                <span id="passwordHelpInline" class="form-text">
-                                    Escolha senha Segura! (Min 8 car)
-                                </span>
-                            </div>
+                                <label for="inputPassword" class="col-form-label">Senha</label>
+                            
+                        </div>
+
+
+
                         </div>
 
                         <div>
-                        <input type="submit" value="Logar" id="Logar">
-                        <input type="reset" value="Limpar" id="Limpar">
+                            <input type="submit" value="Logar" id="Logar">
+                            <input type="reset" value="Limpar" id="Limpar">
                         </div>
 
-                    </fieldset>
-                    
+
                 </form>
             </section>
         </article>
